@@ -7,6 +7,7 @@ This repository holds the shared parts of Bo-Run's dotfiles and is deployed with
 
 | Package | Configures |
 | --- | --- |
+| `editline` | Editline |
 | `git` | Git |
 | `nvim` | Neovim |
 | `readline` | Readline |
